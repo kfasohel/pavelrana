@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.py[cod]
+*.sqlite3
+.env
+
+# Node
+node_modules/
+dist/
+.vite/
+*.log
+
+# Django
+staticfiles/
+
+# VSCode and OS-specific files
+.DS_Store
+.vscode/
